@@ -1,0 +1,10 @@
+{
+  "name": "amazon-pod-listing-assistant",
+  "version": "1.0.0",
+  "description": "Amazon POD Keyword Intelligence & Listing Assistant",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "devDependencies": {}
+}

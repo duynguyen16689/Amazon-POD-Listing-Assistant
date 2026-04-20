@@ -1,0 +1,134 @@
+[
+  {
+    "id": "typography-quote",
+    "style_name": "Typography Quote",
+    "visual_direction": "clean text-focused design, strong font hierarchy",
+    "layout_hints": "centered or stacked text, 2-4 lines",
+    "color_hints": "black, white, high contrast colors",
+    "font_mood": "modern sans-serif or bold serif",
+    "elements_to_include": ["text emphasis", "line breaks"],
+    "elements_to_avoid": ["complex illustration", "clutter"],
+    "best_fit_niches": ["motivation", "office humor", "daily life"]
+  },
+  {
+    "id": "funny-meme",
+    "style_name": "Funny Meme",
+    "visual_direction": "simple illustration with humorous text",
+    "layout_hints": "top text + image + bottom text",
+    "color_hints": "bright colors, high contrast",
+    "font_mood": "playful, casual",
+    "elements_to_include": ["meme face", "cartoon icons"],
+    "elements_to_avoid": ["too much detail", "serious tone"],
+    "best_fit_niches": ["office humor", "introvert", "relatable life"]
+  },
+  {
+    "id": "minimalist-line-art",
+    "style_name": "Minimalist Line Art",
+    "visual_direction": "clean line drawing with lots of whitespace",
+    "layout_hints": "small centered icon or small clean composition",
+    "color_hints": "black, white, neutral tones",
+    "font_mood": "light sans-serif",
+    "elements_to_include": ["line art", "simple shapes"],
+    "elements_to_avoid": ["heavy textures", "complex gradients"],
+    "best_fit_niches": ["aesthetic", "coffee lovers", "lifestyle"]
+  },
+  {
+    "id": "vintage-retro",
+    "style_name": "Vintage Retro",
+    "visual_direction": "faded colors, retro sunset, distressed textures",
+    "layout_hints": "badge style or circular composition",
+    "color_hints": "mustard yellow, burnt orange, faded red",
+    "font_mood": "retro serif or script",
+    "elements_to_include": ["grain texture", "sunset stripes"],
+    "elements_to_avoid": ["sharp modern edges", "neon colors"],
+    "best_fit_niches": ["travel", "outdoor", "nostalgia"]
+  },
+  {
+    "id": "niche-hobby-graphic",
+    "style_name": "Niche Hobby Graphic",
+    "visual_direction": "icon + text focused on specific hobby",
+    "layout_hints": "icon above text or side-by-side",
+    "color_hints": "theme-based depending on hobby",
+    "font_mood": "bold and readable",
+    "elements_to_include": ["tools", "symbols of hobby"],
+    "elements_to_avoid": ["generic imagery", "overly abstract visuals"],
+    "best_fit_niches": ["fishing", "gaming", "pet lovers"]
+  },
+  {
+    "id": "personalized-name-design",
+    "style_name": "Personalized Name Design",
+    "visual_direction": "name as focal point with supporting text",
+    "layout_hints": "large name centered, small quote around",
+    "color_hints": "customizable based on audience",
+    "font_mood": "script + sans-serif combo",
+    "elements_to_include": ["name placeholder", "decorative icons"],
+    "elements_to_avoid": ["fixed text only", "non-editable layout"],
+    "best_fit_niches": ["family gifts", "couples", "birthdays"]
+  },
+  {
+    "id": "aesthetic-chill-art",
+    "style_name": "Aesthetic Chill Art",
+    "visual_direction": "soft, dreamy visuals, lofi or nature inspired",
+    "layout_hints": "full composition scene or centered art",
+    "color_hints": "pastel tones, soft gradients",
+    "font_mood": "light, modern",
+    "elements_to_include": ["nature elements", "sky", "clouds"],
+    "elements_to_avoid": ["harsh contrast", "busy layout"],
+    "best_fit_niches": ["lofi", "japan aesthetic", "relaxation"]
+  },
+  {
+    "id": "dark-humor-sarcasm",
+    "style_name": "Dark Humor Sarcasm",
+    "visual_direction": "simple text with ironic or deadpan tone",
+    "layout_hints": "centered text, minimal decoration",
+    "color_hints": "black, white, muted tones",
+    "font_mood": "plain sans-serif",
+    "elements_to_include": ["subtle icons"],
+    "elements_to_avoid": ["colorful playful style", "cute elements"],
+    "best_fit_niches": ["millennials", "gen z", "office stress"]
+  },
+  {
+    "id": "pop-culture-parody",
+    "style_name": "Pop Culture Parody",
+    "visual_direction": "inspired by trends but modified creatively",
+    "layout_hints": "bold central graphic",
+    "color_hints": "depends on trend, often vibrant",
+    "font_mood": "varies by reference",
+    "elements_to_include": ["parody elements", "symbolic visuals"],
+    "elements_to_avoid": ["copyrighted logos", "exact copies"],
+    "best_fit_niches": ["trending topics", "viral memes", "youth culture"]
+  },
+  {
+    "id": "illustration-cartoon",
+    "style_name": "Illustration Cartoon",
+    "visual_direction": "hand-drawn or digital cartoon style",
+    "layout_hints": "centered character illustration",
+    "color_hints": "bright and fun colors",
+    "font_mood": "rounded, playful",
+    "elements_to_include": ["characters", "expressive faces"],
+    "elements_to_avoid": ["photo realism", "flat boring design"],
+    "best_fit_niches": ["kids", "pet lovers", "cute style"]
+  },
+  {
+    "id": "profession-pride",
+    "style_name": "Profession Pride",
+    "visual_direction": "badge or emblem style with profession icons",
+    "layout_hints": "badge layout, circular or shield",
+    "color_hints": "navy, gold, white",
+    "font_mood": "strong serif or slab",
+    "elements_to_include": ["tools of profession", "badges"],
+    "elements_to_avoid": ["abstract art", "unclear meaning"],
+    "best_fit_niches": ["teacher", "nurse", "engineer"]
+  },
+  {
+    "id": "motivational-quote",
+    "style_name": "Motivational Quote",
+    "visual_direction": "uplifting message with clean layout",
+    "layout_hints": "centered quote, emphasis on keywords",
+    "color_hints": "black, white, gold accent",
+    "font_mood": "modern serif or elegant sans-serif",
+    "elements_to_include": ["underline accents", "highlight words"],
+    "elements_to_avoid": ["dark tone", "messy typography"],
+    "best_fit_niches": ["self development", "fitness", "entrepreneur"]
+  }
+]

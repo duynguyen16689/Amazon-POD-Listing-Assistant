@@ -1,0 +1,8 @@
+PyQt6>=6.6.0
+# qdarktheme>=2.1.0  # Not available for Python 3.13; app uses built-in dark palette fallback
+pandas>=2.1.0
+openpyxl>=3.1.0
+openai>=1.0.0
+requests>=2.31.0
+pyperclip>=1.8.2
+pyinstaller>=6.0.0
